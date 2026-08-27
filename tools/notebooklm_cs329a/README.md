@@ -10,7 +10,7 @@ automation used to build a NotebookLM library for
 - One aggregate notebook with all 34 papers and all 9 public course videos.
 - Topic notebooks include their corresponding public lecture video where one
   is available.
-- Every notebook has three Studio generations submitted in Simplified Chinese:
+- Every notebook has three Studio generations generated and verified in Simplified Chinese:
   - Audio Overview: **Long**, all sources.
   - Video Overview: **Detailed explanation**, all sources.
   - Presentation: **Detailed presentation**, default (longest available)
@@ -24,7 +24,7 @@ automation used to build a NotebookLM library for
 - `import_notebooks.py`: resumable notebook/source importer.
 - `progress.json`: verified source-import checkpoint.
 - `generate_studio.py`: resumable maximum-detail Studio generator.
-- `generation_progress.json`: accepted Studio-generation requests.
+- `generation_progress.json`: verified Studio-generation requests.
 - `monitor_studio.py`: read-only Studio status scanner.
 - `generation_status.json`: latest observed generation state, when present.
 

@@ -53,7 +53,7 @@ def main() -> int:
             # cards reload. Switch tabs once and read again before reporting.
             generator.sources_tab()
             generator.studio_tab()
-            time.sleep(3)
+            time.sleep(8)
             cards = read_cards()
         generating = sum("正在生成" in card for card in cards)
         failed = sum("失败" in card for card in cards)

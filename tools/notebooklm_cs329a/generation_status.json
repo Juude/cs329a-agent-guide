@@ -1,0 +1,119 @@
+{
+  "notebooks": {
+    "CS329A · 测试时计算扩展（TTC）": {
+      "cards": [
+        "推理算力让小模型逆袭大模型\n49:10\n•\n5 个来源",
+        "测试时计算：AI规模扩展的新前沿\n详细说明\n•\n5 个来源",
+        "Inference Scaling Paradigm\n5 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 可靠验证（VERIFY）": {
+      "cards": [
+        "AI如何学会严谨推理\n44:16\n•\n5 个来源",
+        "教导AI检查作业：推理演进\n详细说明\n•\n5 个来源",
+        "AI Reasoning Verification Scaling\n5 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 工具与执行反馈（ACT）": {
+      "cards": [
+        "AI的内心独白与自我约束\n25:55\n•\n4 个来源",
+        "ReAct：语言模型推理与行动协同\n详细说明\n•\n4 个来源",
+        "The Autonomous AI Blueprint\n4 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 多步推理与规划（PLAN）": {
+      "cards": [
+        "大模型多步推理的底层逻辑\n41:06\n•\n6 个来源",
+        "AI Agent Cognitive Blueprints\n6 个来源",
+        "揭秘下一代AI智能体\n详细说明\n•\n6 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 训练时扩展与 RL（TRAIN）": {
+      "cards": [
+        "大模型教自己学逻辑\n46:42\n•\n4 个来源",
+        "STaR: 自我指导推理器\n详细说明\n•\n4 个来源",
+        "Expert LLM Reasoning Evolution\n4 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 开放式自我改进（EVOLVE）": {
+      "cards": [
+        "15美元的AI科学家\n52:55\n•\n4 个来源",
+        "自动化的尺度：人工智能通往独立之路\n详细说明\n•\n4 个来源",
+        "The Agentic Blueprint\n4 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 搜索与研究 Agent（SEARCH）": {
+      "cards": [
+        "测试时计算让AI学会推理\n35:58\n•\n4 个来源",
+        "深度解析：AI在解决复杂问题中的演进\n详细说明\n•\n4 个来源",
+        "The Search Space Blueprint\n4 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 软件工程 Agent（CODE）": {
+      "cards": [
+        "自我纠错的AI超级工程师\n53:27\n•\n3 个来源",
+        "解析：翻译超算性能\n详细说明\n•\n3 个来源",
+        "Agentic System Engineering\n3 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · Agent 记忆（MEMORY）": {
+      "cards": [
+        "赋予大模型无限记忆与极速\n24:43\n•\n3 个来源",
+        "MemGPT：大语言模型迈向操作系统\n详细说明\n•\n3 个来源",
+        "Infinite Context Architecture\n3 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · Agent 评测（EVAL）": {
+      "cards": [
+        "1个月的AI智能体与工作的未来\n详细说明\n•\n4 个来源",
+        "2027年AI挑战一个月时间视野\n35:59\n•\n4 个来源",
+        "Digital Employee Capability Blueprint\n4 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    },
+    "CS329A · 全部论文（34 篇）": {
+      "cards": [
+        "AI代理如何自主进化\n40:34\n•\n43 个来源",
+        "人工智能的演进：从规模到智能体\n详细说明\n•\n43 个来源",
+        "AI Agent Self-Evolution Blueprint\n43 个来源"
+      ],
+      "generating": 0,
+      "completed": 3,
+      "failed": 0
+    }
+  },
+  "totals": {
+    "completed": 33,
+    "generating": 0,
+    "failed": 0
+  }
+}
