@@ -1,0 +1,35 @@
+group	group_cn	notebook	filename	url
+TTC	测试时计算扩展	CS329A · 测试时计算扩展（TTC）	01-large-language-monkeys.pdf	https://arxiv.org/pdf/2407.21787
+TTC	测试时计算扩展	CS329A · 测试时计算扩展（TTC）	02-archon.pdf	https://arxiv.org/pdf/2409.15254
+TTC	测试时计算扩展	CS329A · 测试时计算扩展（TTC）	03-scaling-test-time-compute-optimally.pdf	https://arxiv.org/pdf/2408.03314
+TTC	测试时计算扩展	CS329A · 测试时计算扩展（TTC）	04-large-language-monkeys-power-laws.pdf	https://arxiv.org/pdf/2502.17578
+VERIFY	可靠验证	CS329A · 可靠验证（VERIFY）	01-generation-verification-gap.pdf	https://arxiv.org/pdf/2506.18203
+VERIFY	可靠验证	CS329A · 可靠验证（VERIFY）	02-training-verifiers-math-word-problems.pdf	https://arxiv.org/pdf/2110.14168
+VERIFY	可靠验证	CS329A · 可靠验证（VERIFY）	03-lets-verify-step-by-step.pdf	https://arxiv.org/pdf/2305.20050
+VERIFY	可靠验证	CS329A · 可靠验证（VERIFY）	04-math-shepherd.pdf	https://arxiv.org/pdf/2312.08935
+ACT	工具与执行反馈	CS329A · 工具与执行反馈（ACT）	01-react.pdf	https://arxiv.org/pdf/2210.03629
+ACT	工具与执行反馈	CS329A · 工具与执行反馈（ACT）	02-rlef.pdf	https://arxiv.org/pdf/2410.02089
+ACT	工具与执行反馈	CS329A · 工具与执行反馈（ACT）	03-constitutional-ai.pdf	https://arxiv.org/pdf/2212.08073
+PLAN	多步推理与规划	CS329A · 多步推理与规划（PLAN）	01-swirl.pdf	https://arxiv.org/pdf/2504.04736
+PLAN	多步推理与规划	CS329A · 多步推理与规划（PLAN）	02-language-agent-tree-search.pdf	https://arxiv.org/pdf/2310.04406
+PLAN	多步推理与规划	CS329A · 多步推理与规划（PLAN）	03-sprint.pdf	https://arxiv.org/pdf/2506.05745
+PLAN	多步推理与规划	CS329A · 多步推理与规划（PLAN）	04-adapt.pdf	https://arxiv.org/pdf/2311.05772
+PLAN	多步推理与规划	CS329A · 多步推理与规划（PLAN）	05-wider-or-deeper.pdf	https://arxiv.org/pdf/2503.04412
+TRAIN	训练时扩展与强化学习	CS329A · 训练时扩展与 RL（TRAIN）	01-star.pdf	https://arxiv.org/pdf/2203.14465
+TRAIN	训练时扩展与强化学习	CS329A · 训练时扩展与 RL（TRAIN）	02-deepseekmath-grpo.pdf	https://arxiv.org/pdf/2402.03300
+TRAIN	训练时扩展与强化学习	CS329A · 训练时扩展与 RL（TRAIN）	03-dapo.pdf	https://arxiv.org/pdf/2503.14476
+EVOLVE	开放式自我改进	CS329A · 开放式自我改进（EVOLVE）	01-darwin-godel-machine.pdf	https://arxiv.org/pdf/2505.22954
+EVOLVE	开放式自我改进	CS329A · 开放式自我改进（EVOLVE）	02-ai-scientist.pdf	https://arxiv.org/pdf/2408.06292
+EVOLVE	开放式自我改进	CS329A · 开放式自我改进（EVOLVE）	03-alphaevolve.pdf	https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf
+SEARCH	搜索与研究 Agent	CS329A · 搜索与研究 Agent（SEARCH）	01-alphacode.pdf	https://arxiv.org/pdf/2203.07814
+SEARCH	搜索与研究 Agent	CS329A · 搜索与研究 Agent（SEARCH）	02-alphacode-2.pdf	https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf
+SEARCH	搜索与研究 Agent	CS329A · 搜索与研究 Agent（SEARCH）	03-search-o1.pdf	https://arxiv.org/pdf/2501.05366
+CODE	软件工程 Agent	CS329A · 软件工程 Agent（CODE）	01-codemonkeys.pdf	https://arxiv.org/pdf/2501.14723
+CODE	软件工程 Agent	CS329A · 软件工程 Agent（CODE）	02-kernelbench.pdf	https://arxiv.org/pdf/2502.10517
+CODE	软件工程 Agent	CS329A · 软件工程 Agent（CODE）	03-llm-optimizers-agent-system-interfaces.pdf	https://arxiv.org/pdf/2410.15625
+MEMORY	Agent 记忆	CS329A · Agent 记忆（MEMORY）	01-cartridges.pdf	https://arxiv.org/pdf/2506.06266
+MEMORY	Agent 记忆	CS329A · Agent 记忆（MEMORY）	02-memgpt.pdf	https://arxiv.org/pdf/2310.08560
+MEMORY	Agent 记忆	CS329A · Agent 记忆（MEMORY）	03-cacheblend.pdf	https://arxiv.org/pdf/2405.16444
+EVAL	Agent 评测	CS329A · Agent 评测（EVAL）	01-long-tasks.pdf	https://arxiv.org/pdf/2503.14499
+EVAL	Agent 评测	CS329A · Agent 评测（EVAL）	02-gdpval.pdf	https://arxiv.org/pdf/2510.04374
+EVAL	Agent 评测	CS329A · Agent 评测（EVAL）	03-deepscholar-bench.pdf	https://arxiv.org/pdf/2508.20033

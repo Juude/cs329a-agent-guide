@@ -1,0 +1,9 @@
+group	lecture	title	url
+TTC	02	Test-Time Compute Scaling	https://www.youtube.com/watch?v=-Ggc37xLj_Y
+VERIFY	03	Robust Verification	https://www.youtube.com/watch?v=p7TdPUcPoik
+ACT	04	Learning from Feedback with Tools / Code	https://www.youtube.com/watch?v=Lxh9RF5S-K0
+PLAN	05	Multi-Step Reasoning / Planning	https://www.youtube.com/watch?v=Ml_fp9XkB8Y
+TRAIN	06	Train-Time Scaling / Scaling RL	https://www.youtube.com/watch?v=yVnmHSAy3ck
+EVOLVE	07	Search & Deep Research Agents	https://www.youtube.com/watch?v=Uni9dqyuuDM
+SEARCH	07	Search & Deep Research Agents	https://www.youtube.com/watch?v=Uni9dqyuuDM
+EVAL	08	Agentic Evaluations & Long-Horizon Tasks	https://www.youtube.com/watch?v=8JAqLnTaZu4

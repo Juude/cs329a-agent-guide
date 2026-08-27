@@ -1,0 +1,109 @@
+{
+  "CS329A · 测试时计算扩展（TTC）": [
+    "https://arxiv.org/pdf/2407.21787",
+    "https://arxiv.org/pdf/2409.15254",
+    "https://www.youtube.com/watch?v=-Ggc37xLj_Y",
+    "https://arxiv.org/pdf/2408.03314",
+    "https://arxiv.org/pdf/2502.17578"
+  ],
+  "CS329A · 可靠验证（VERIFY）": [
+    "https://arxiv.org/pdf/2506.18203",
+    "https://arxiv.org/pdf/2110.14168",
+    "https://arxiv.org/pdf/2305.20050",
+    "https://arxiv.org/pdf/2312.08935",
+    "https://www.youtube.com/watch?v=p7TdPUcPoik"
+  ],
+  "CS329A · 工具与执行反馈（ACT）": [
+    "https://arxiv.org/pdf/2210.03629",
+    "https://arxiv.org/pdf/2410.02089",
+    "https://arxiv.org/pdf/2212.08073",
+    "https://www.youtube.com/watch?v=Lxh9RF5S-K0"
+  ],
+  "CS329A · 多步推理与规划（PLAN）": [
+    "https://arxiv.org/pdf/2504.04736",
+    "https://arxiv.org/pdf/2310.04406",
+    "https://arxiv.org/pdf/2506.05745",
+    "https://arxiv.org/pdf/2311.05772",
+    "https://arxiv.org/pdf/2503.04412",
+    "https://www.youtube.com/watch?v=Ml_fp9XkB8Y"
+  ],
+  "CS329A · 训练时扩展与 RL（TRAIN）": [
+    "https://arxiv.org/pdf/2203.14465",
+    "https://arxiv.org/pdf/2402.03300",
+    "https://arxiv.org/pdf/2503.14476",
+    "https://www.youtube.com/watch?v=yVnmHSAy3ck"
+  ],
+  "CS329A · 开放式自我改进（EVOLVE）": [
+    "https://arxiv.org/pdf/2505.22954",
+    "https://arxiv.org/pdf/2408.06292",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf",
+    "https://www.youtube.com/watch?v=Uni9dqyuuDM"
+  ],
+  "CS329A · 搜索与研究 Agent（SEARCH）": [
+    "https://arxiv.org/pdf/2203.07814",
+    "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+    "https://arxiv.org/pdf/2501.05366",
+    "https://www.youtube.com/watch?v=Uni9dqyuuDM"
+  ],
+  "CS329A · Agent 记忆（MEMORY）": [
+    "https://arxiv.org/pdf/2506.06266",
+    "https://arxiv.org/pdf/2310.08560",
+    "https://arxiv.org/pdf/2405.16444"
+  ],
+  "CS329A · 软件工程 Agent（CODE）": [
+    "https://arxiv.org/pdf/2501.14723",
+    "https://arxiv.org/pdf/2502.10517",
+    "https://arxiv.org/pdf/2410.15625"
+  ],
+  "CS329A · Agent 评测（EVAL）": [
+    "https://arxiv.org/pdf/2503.14499",
+    "https://arxiv.org/pdf/2510.04374",
+    "https://arxiv.org/pdf/2508.20033",
+    "https://www.youtube.com/watch?v=8JAqLnTaZu4"
+  ],
+  "CS329A · 全部论文（34 篇）": [
+    "https://arxiv.org/pdf/2407.21787",
+    "https://arxiv.org/pdf/2409.15254",
+    "https://arxiv.org/pdf/2408.03314",
+    "https://arxiv.org/pdf/2502.17578",
+    "https://arxiv.org/pdf/2506.18203",
+    "https://arxiv.org/pdf/2110.14168",
+    "https://arxiv.org/pdf/2305.20050",
+    "https://arxiv.org/pdf/2312.08935",
+    "https://arxiv.org/pdf/2210.03629",
+    "https://arxiv.org/pdf/2410.02089",
+    "https://arxiv.org/pdf/2212.08073",
+    "https://arxiv.org/pdf/2504.04736",
+    "https://arxiv.org/pdf/2310.04406",
+    "https://arxiv.org/pdf/2506.05745",
+    "https://arxiv.org/pdf/2311.05772",
+    "https://arxiv.org/pdf/2503.04412",
+    "https://arxiv.org/pdf/2203.14465",
+    "https://arxiv.org/pdf/2402.03300",
+    "https://arxiv.org/pdf/2503.14476",
+    "https://arxiv.org/pdf/2505.22954",
+    "https://arxiv.org/pdf/2408.06292",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf",
+    "https://arxiv.org/pdf/2203.07814",
+    "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+    "https://arxiv.org/pdf/2501.05366",
+    "https://arxiv.org/pdf/2501.14723",
+    "https://arxiv.org/pdf/2502.10517",
+    "https://arxiv.org/pdf/2410.15625",
+    "https://arxiv.org/pdf/2506.06266",
+    "https://arxiv.org/pdf/2310.08560",
+    "https://arxiv.org/pdf/2405.16444",
+    "https://arxiv.org/pdf/2503.14499",
+    "https://arxiv.org/pdf/2510.04374",
+    "https://arxiv.org/pdf/2508.20033",
+    "https://www.youtube.com/watch?v=6YnLB0XbTnI",
+    "https://www.youtube.com/watch?v=-Ggc37xLj_Y",
+    "https://www.youtube.com/watch?v=p7TdPUcPoik",
+    "https://www.youtube.com/watch?v=Lxh9RF5S-K0",
+    "https://www.youtube.com/watch?v=Ml_fp9XkB8Y",
+    "https://www.youtube.com/watch?v=yVnmHSAy3ck",
+    "https://www.youtube.com/watch?v=Uni9dqyuuDM",
+    "https://www.youtube.com/watch?v=8JAqLnTaZu4",
+    "https://www.youtube.com/watch?v=AyO6wyu4DEg"
+  ]
+}
