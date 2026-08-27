@@ -1,0 +1,156 @@
+{
+  "CS329A · 测试时计算扩展（TTC）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 可靠验证（VERIFY）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 工具与执行反馈（ACT）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 多步推理与规划（PLAN）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 训练时扩展与 RL（TRAIN）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 开放式自我改进（EVOLVE）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 搜索与研究 Agent（SEARCH）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 软件工程 Agent（CODE）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · Agent 记忆（MEMORY）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · Agent 评测（EVAL）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  },
+  "CS329A · 全部论文（34 篇）": {
+    "audio": {
+      "status": "submitted",
+      "spec": "长 / 简体中文 / 全部来源"
+    },
+    "video": {
+      "status": "submitted",
+      "spec": "详细说明 / 简体中文 / 全部来源"
+    },
+    "slides": {
+      "status": "submitted",
+      "spec": "详细演示文稿 / 默认长度 / 简体中文 / 全部来源"
+    }
+  }
+}
